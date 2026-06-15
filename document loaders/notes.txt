@@ -1,0 +1,135 @@
+
+MICROPROCESSORS VERSUS MICROCONTROLLERS 
+Differentiate between microprocessor and microcontroller. 
+MICROPROCESSOR 
+Microprocessors  generally doesn‘t  have  RAM, 
+ROM and I/O pins. 
+MICROCONTROLLER 
+Microcontroller is ‗all in one processor, with 
+RAM, I/O ports all on the chip. 
+Microprocessors usually use its pins as a bus to 
+interface to RAM, ROM, and peripheral devices. 
+Hence, the controlling bus is expandable at the 
+board level. 
+Controlling bus is internal and not available to the 
+board designer. 
+Microprocessors are generally capable of being 
+built into bigger general purpose applications. 
+Microprocessors, generally do not have power 
+saving system. 
+Microcontrollers are usually used for more 
+dedicated applications. 
+Microcontrollers have power saving system, like 
+idle mode or power saving mode, so overall it uses 
+less power. 
+The overall cost of systems made with 
+Microprocessor is high,  because  of the  high 
+number of external components required. 
+Microcontrollers are made by using complementary 
+metal oxide semiconductor technology; so they are 
+far cheaper than Microprocessors. 
+Processing speed of general microprocessors is 
+above 1GHz; so it works much faster than 
+Microcontrollers. 
+Processing speed of Microcontrollers is about 
+8MHz to 50MHz. 
+Microprocessors are based on von-Neumann 
+model; where, program and data are stored in same 
+memory module. 
+Microcontrollers are based on Harvard architecture; 
+where, program memory and data memory are 
+separate. 
+Web link: http://www.differencebetween.net/technology/difference-between-microprocessor-and- 
+microcontroller/ 
+THE RISC DESIGN PHILOSOPHY 
+Explain RISC design philosophy. 
+The ARM core uses reduced instruction set computer (RISC) architecture. RISC is a design philosophy 
+aimed at delivering simple but powerful instructions that execute within a single cycle at a high clock 
+speed. 
+The RISC philosophy concentrates on reducing the complexity of instructions performed by the hardware 
+because it is easier to provide greater flexibility and intelligence in software rather than hardware. 
+2 
+Microcontrollers 
+BCS402 
+As a result, a RISC design places greater demands on the compiler. 
+In contrast, the traditional complex instruction set computer (CISC) relies more on the hardware for 
+instruction functionality, and consequently the CISC instructions are more complicated. The following 
+Figure illustrates these major differences. 
+The RISC philosophy is implemented with four major design rules: 
+1. Instructions—RISC processors have a reduced number of instruction classes. These classes provide 
+simple operations that can each execute in a single cycle. The compiler or programmer synthesizes 
+complicated operations (for example, a divide operation) by combining several simple instructions. Each 
+instruction is having fixed length to allow the pipeline to fetch future instructions before decoding the 
+current instruction. 
+ In contrast, in CISC, instructions are often of variable size and take many cycles to execute. 
+2. Pipelines— the processing of instructions is broken down into smaller units that can be executed in 
+parallel by pipelines. Ideally the pipeline advances by one step on each cycle for maximum throughput. 
+Instructions can be decoded in one pipeline stage. 
+ There is no need for an instruction to be executed by a mini-program called microcode as on CISC 
+processors. 
+3. Registers—RISC machines have a large general-purpose register set. Any register can contain either 
+data or an address. Registers act as the fast local memory store for all data processing operations. 
+ In contrast, CISC processors have dedicated registers for specific purposes. 
+4. Load-store architecture—the processor operates on data held in registers. Separate load and store 
+instructions transfer data between the register bank and external memory. Memory accesses are costly, so 
+separating memory accesses from data processing provides an advantage because you can use data items 
+held in the register bank multiple times without needing multiple memory accesses. 
+ In contrast, with a CISC design the data processing operations can act on memory directly. 
+These design rules allow a RISC processor to be simpler, and thus the core can operate at higher clock 
+frequencies. 
+ In contrast, traditional CISC processors are more complex and operate at lower clock frequencies. 
+Web link: https://en.wikipedia.org/wiki/Reduced_instruction_set_computer 
+3 
+Microcontrollers BCS402 
+4 
+ 
+ 
+THE ARM DESIGN PHILOSOPHY 
+Explain ARM design philosophy. 
+How ARM instruction set differs from pure RISC definition? 
+Explain properties of ARM instruction set that make the ARM instruction set 
+suitable for embedded applications. 
+There are a number of physical features that have driven the ARM processor design. 
+ Portable embedded systems require battery power. The ARM processor has been specially 
+designed to be small to reduce power consumption and extend battery operation—essential for 
+applications such as mobile phones and personal digital assistants (PDAs). 
+ High code density is another major requirement since embedded systems have limited memory 
+due to cost and/or physical size restrictions—useful for applications that have limited on-board 
+memory, such as mobile phones and mass storage devices. 
+ Embedded systems are price sensitive 
+ Hence, use slow and low-cost memory devices to get substantial savings—essential for 
+high-volume applications like digital cameras. 
+ Also, reduce the area of the die taken up by the embedded processor; smaller the area used 
+by the embedded processor, reduced cost of the design and manufacturing for the end 
+product. 
+ ARM has incorporated hardware debug technology within the processor so that software 
+engineers can view what is happening while the processor is executing code. With greater 
+visibility, software engineers can resolve issues faster. 
+ The ARM core is not a pure RISC architecture because of the constraints of its primary 
+application—the embedded system. In some sense, the strength of the ARM core is that it does not 
+take the RISC concept too far. 
+Instruction Set for Embedded Systems: 
+The ARM instruction set differs from the pure RISC definition in several ways that make the ARM 
+instruction set suitable for embedded applications: 
+ Variable cycle execution for certain instructions—not every ARM instruction executes in a single 
+cycle. For example, load-store-multiple instructions vary in the number of execution cycles 
+depending upon the number of registers being transferred. The transfer can occur on sequential 
+memory addresses. Code density is also improved since multiple register transfers are common 
+operations at the start and end of functions. 
+Microcontrollers 
+BCS402 
+ Inline barrel shifter leading to more complex instructions—the inline barrel shifter is a hardware 
+component that pre processes one of the input registers before it is used by an instruction. This 
+expands the capability of many instructions to improve core performance and code density. 
+ Thumb 16-bit instruction set—ARM enhanced the processor core by adding a second 16-bit 
+instruction set called Thumb that permits the ARM core to execute either 16- or 32-bit 
+instructions. The 16-bit instructions improve code density by about 30% over 32-bit fixed-length 
+instructions. 
+ Conditional execution—an instruction is only executed when a specific condition has been 
+satisfied. This feature improves performance and code density by reducing branch instructions. 
+ Enhanced instructions—The enhanced digital signal processor (DSP) instructions were added to 
+the standard ARM instruction set to support fast 16×16-bit multiplier operations. These 
+instructions allow a faster-performing ARM processor. 
+These additional features have made the ARM processor one of the most commonly used 32-bit 
+embedded processor cores. 
+EMBEDDED SYSTEM HARDWARE 

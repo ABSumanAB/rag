@@ -1,0 +1,47 @@
+# Core LLM + RAG Framework
+langchain
+langchain-community
+langchain-core
+
+# Mistral AI
+langchain-mistralai
+mistralai
+
+# Vector Database (ChromaDB)
+chromadb
+
+# Embeddings
+sentence-transformers
+
+# Document Loaders
+pypdf
+unstructured
+python-docx
+
+# Text Splitting & Processing
+tiktoken
+
+# Environment Variables
+python-dotenv
+
+# API / Backend (optional but useful)
+fastapi
+uvicorn
+
+# Frontend UI (optional)
+streamlit
+
+# Web scraping (optional)
+beautifulsoup4
+requests
+
+# Utilities
+numpy
+pandas
+
+# Logging / Debugging
+loguru
+
+# Optional: HuggingFace (if you experiment)
+transformers
+huggingface-hub
